@@ -1,0 +1,10 @@
+footer{
+  background-color: rgb(43, 28, 57);
+  padding: 1em 0;
+  text-align: center;
+  color:aliceblue;
+position: fixed;
+	bottom: 0;
+	width: 100%;
+	height: 50px;
+}

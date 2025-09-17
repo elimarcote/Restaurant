@@ -1,0 +1,19 @@
+header{
+  background-color: blueviolet;
+  padding: 20px;
+
+}
+
+nav a{
+
+color: white;
+margin: 0 10 px;
+text-decoration:none;
+padding: 10px 20px;
+}
+nav a:hover{
+
+  background-color: aliceblue;
+  color:black;
+  border-radius: 20px;
+}
